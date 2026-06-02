@@ -1,0 +1,41 @@
+1  sudo yum update -y
+    2  sudo yum install git -y
+    3  git --version
+    4  mkdir github-for-devops
+    5  ls
+    6  cd  git
+    7  cd  github-for-devops
+    8  ls
+    9  git init
+   10  ls
+   11  ls  -lrt
+   12  ls -a
+   13  git staus
+   14  git status
+   15  cd
+   16  sudo yum install python3 -y
+   17  ls
+   18  cd github-for-devops/
+   19  ls
+   20  ls -a
+   21  touch testing.py
+   22  ls
+   23  vi testing.py
+   24  git status
+   25  git add .
+   26  git status
+   27  git rm --cached testing.py
+   28  git status
+   29  git add .
+   30  git status
+   31  git commit -m  "added testing files"
+   32  git staus
+   33  git status
+   34  ls
+   35  rm testing.py
+   36  ls
+   37  git status
+   38  git restore testing.py
+   39  git status
+   40  history
+
