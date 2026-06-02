@@ -54,4 +54,6 @@
    50  git remote -v
    51  git push origin master
    52  hitory
+
+this is some new changes 
    53  histoy
